@@ -2,7 +2,7 @@
 
 ## Gitter Live Chat:
 
-Click here: [![Gitter Chat](https://badges.gitter.im/gitterHQ/gitter.png)](https://gitter.im/SpaceAppsTartu/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link)
+[![Gitter Chat](https://badges.gitter.im/gitterHQ/gitter.png)](https://gitter.im/SpaceAppsTartu/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link)
 
 Link URL: https://gitter.im/SpaceAppsTartu/Lobby
 
