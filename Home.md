@@ -1,14 +1,20 @@
 # Welcome to the NASA Space Apps Challenge 2018 Tartu wiki!
 
-[![Gitter Live chat](https://badges.gitter.im/gitterHQ/gitter.png)]
-(https://gitter.im/SpaceAppsTartu/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link)
+## Gitter Live Chat:
 
-[Gitter Chat](https://gitter.im/SpaceAppsTartu/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link)
+Click here: [![Gitter Chat](https://badges.gitter.im/gitterHQ/gitter.png)](https://gitter.im/SpaceAppsTartu/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link)
 
-[![Gitter IM Logo](https://badges.gitter.im/gitterHQ/gitter.png)](https://gitter.im/SpaceAppsTartu/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link)
+Link URL: https://gitter.im/SpaceAppsTartu/Lobby
 
 ## Ideas
 
+Her we will list all ideas that will be presented on Friday at the Idea Pitching Session. Teams form around the ideas.
+
+1. Multi-Asteroid Touring
+2. ...
 
 ## Teams
+
+1. be the first team
+2. ...
 
