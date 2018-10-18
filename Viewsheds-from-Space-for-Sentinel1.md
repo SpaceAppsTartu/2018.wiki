@@ -29,7 +29,9 @@ Ideally, a tool/workflow/script-able solution that enables to analyse the geogra
 **Example:**
 
 Object location is marked in yellow (see the pic), DEM is as background and darker blue marks the areas where the object can be seen. 
- 
+
+![DEM](https://github.com/SpaceAppsTartu/2018/blob/master/datel-idea-graphic-dem.png)
+
 Test object: 
 
 - https://goo.gl/maps/5kxphhFGVUS2
