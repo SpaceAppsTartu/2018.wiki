@@ -8,7 +8,7 @@ Link URL: https://gitter.im/SpaceAppsTartu/Lobby
 
 ## Ideas
 
-Her we will list all ideas that will be presented on Friday at the Idea Pitching Session. Teams form around the ideas.
+Here we will list all ideas that will be presented on Friday at the Idea Pitching Session. Teams form around the ideas.
 
 1. Multi-Asteroid Touring
 2. ...
