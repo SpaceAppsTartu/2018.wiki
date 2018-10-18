@@ -14,7 +14,7 @@ Here we will list all ideas that will be presented on Friday at the Idea Pitchin
 
 2. ... by Datel
 
-3. [[Map inhabited areas and estimate population|PositiumMapIdea]]
+3. [[Map inhabited areas and estimate population|Map-inhabited-areas-and-estimate-population]]
 
 ## Teams
 
