@@ -12,9 +12,9 @@ Here we will list all ideas that will be presented on Friday at the Idea Pitchin
 
 1. [Multi-Asteroid Touring](https://github.com/SpaceAppsTartu/2018/wiki/Idea---Multi-Asteroid-Touring) by Andris Slavinskis from Tartu Observatory/EstCUBE/NASA 
 
-2. ... by Datel
+2. [[Viewsheds from Space: The visibility of a geographic place from Sentinel-1|Viewsheds-from-Space-for-Sentinel1]] by Datel
 
-3. [[Map inhabited areas and estimate population|Map-inhabited-areas-and-estimate-population]]
+3. [[Map inhabited areas and estimate population|Map-inhabited-areas-and-estimate-population]] by Positium
 
 ## Teams
 
