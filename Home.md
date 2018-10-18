@@ -10,12 +10,14 @@ Link URL: https://gitter.im/SpaceAppsTartu/Lobby
 
 Here we will list all ideas that will be presented on Friday at the Idea Pitching Session. Teams form around the ideas.
 
-1. [Multi-Asteroid Touring](https://github.com/SpaceAppsTartu/2018/wiki/Idea---Multi-Asteroid-Touring)
+1. [Multi-Asteroid Touring](https://github.com/SpaceAppsTartu/2018/wiki/Idea---Multi-Asteroid-Touring) by Andris Slavinskis from Tartu Observatory/EstCUBE/NASA 
 
-2. ...
+2. ... by Datel
+
+3. [[Map inhabited areas and estimate population|PositiumMapIdea]]
 
 ## Teams
 
-1. be the first team
+1. be the first team, and get your GitHub repository linked here
 2. ...
 
