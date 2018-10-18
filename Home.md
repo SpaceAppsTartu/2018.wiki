@@ -10,7 +10,8 @@ Link URL: https://gitter.im/SpaceAppsTartu/Lobby
 
 Here we will list all ideas that will be presented on Friday at the Idea Pitching Session. Teams form around the ideas.
 
-1. Multi-Asteroid Touring
+1. [Multi-Asteroid Touring](https://github.com/SpaceAppsTartu/2018/wiki/Idea---Multi-Asteroid-Touring)
+
 2. ...
 
 ## Teams
