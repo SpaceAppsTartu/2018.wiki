@@ -57,4 +57,15 @@ Object location query for the image and orbit depending on the swath:
 
 - https://scihub.copernicus.eu/userguide/5APIsAndBatchScripting
 
+Additional bonus features (if you can do it):
+
+1. Could have an API
+2. Inputs and outputs could be integrated with other components
+3. Source code 50% comments
+4. Software should have installation guide and list of all the sub-components with version numbers
+5. Software should be tested and have documentation
+6. Software could have analysis
+7. Should be based on 100% open source packages
+8. Component could have a GUI that enables to enter coordinate of the object and returns the height, location and visibility on the map.
+9. Preferably developed in Java
 
