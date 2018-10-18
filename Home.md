@@ -16,6 +16,8 @@ Here we will list all ideas that will be presented on Friday at the Idea Pitchin
 
 3. [[Map inhabited areas and estimate population|Map-inhabited-areas-and-estimate-population]] by Positium
 
+4. more ideas ...
+
 ## Teams
 
 1. be the first team, and get your GitHub repository linked here
