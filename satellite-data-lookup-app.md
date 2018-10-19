@@ -8,3 +8,4 @@ Many satellites provide information about land surface temperature (LST), vegeta
 
 Manually sorting out all publicly available data sets form different data providers is time consuming. An automated search engine could easily rank all data sets to tabular form to make it easier for users to look for the interested parts.
 
+[More details](https://github.com/SpaceAppsTartu/2018/blob/master/Tartu_NASA_Space%20App%20idea%20satellite%20data%20lookup.pdf)
