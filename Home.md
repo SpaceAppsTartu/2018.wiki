@@ -1,5 +1,9 @@
 # Welcome to the NASA Space Apps Challenge 2018 Tartu wiki!
 
+## Toolkit, selected goodies, advises, sites and softwarez for you to get started even faster
+
+[Toolkit.pdf](https://github.com/SpaceAppsTartu/2018/blob/master/Toolkit.pdf)
+
 ## Gitter Live Chat:
 
 [![Gitter Chat](https://badges.gitter.im/gitterHQ/gitter.png)](https://gitter.im/SpaceAppsTartu/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link)
