@@ -20,7 +20,9 @@ Here we will list all ideas that will be presented on Friday at the Idea Pitchin
 
 3. [[Map inhabited areas and estimate population|Map-inhabited-areas-and-estimate-population]] by Positium
 
-4. more ideas ...
+4. [[App look up best available dataset among many satellites|satellite-data-lookup-app]] by Dept. of Geography, UT
+
+5. more ideas ...
 
 ## Teams
 
