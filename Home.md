@@ -22,7 +22,21 @@ Here we will list all ideas that will be presented on Friday at the Idea Pitchin
 
 4. [[App look up best available dataset among many satellites|satellite-data-lookup-app]] by Dept. of Geography, UT
 
-5. more ideas ...
+5. [[On the Shoulders of Giants (NASA Challenge)|On the Shoulders of Giants (NASA Challenge)]]
+
+6. [[Artify the Earth (NASA Challenge)|Artify the Earth (NASA Challenge)]]
+
+7. [[Polar Opposites (NASA Challenge)|Polar Opposites (NASA Challenge)]]
+
+8. [[Spot That Fire! (NASA Challenge)|Spot That Fire! (NASA Challenge)]]
+
+9. [[Space Apps: The Documentary (NASA Challenge)|Space Apps: The Documentary (NASA Challenge)]]
+
+10. [[Polar Quest (NASA Challenge)|Polar Quest (NASA Challenge)]]
+
+11. [[Invent Your Own Challenge|Invent Your Own Challenge]]
+
+12. more ideas ...
 
 ## Teams
 
