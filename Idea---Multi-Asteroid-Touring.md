@@ -10,13 +10,14 @@ There are two principal ways the asteroids are studied. First, via distant, typi
 
 The pinnacle of asteroid science is sample return missions. This is evident with the past mission Hayabusa to Itokawa, Hayabusa2 which is currently at Ryugu and OSIRIS-Rex which is in development and will land on Bennu. In addition, DART mission is being developed to impact Didymos’ moon. Planning such missions is extremely difficult because very little is known about landing and sampling sites.
 
-We have made a preliminary study of Multi-Asteroid Touring mission which would flyby hundreds of asteroids using tens of nanospacecraft equipped with electric solar wind sails. While flybys provide simple measurements of spectral imaging, the mission’s strength is in numbers – provide close-range images of an order of magnitude more asteroids of various spectral types and sizes and in various families. One of the objectives is to map potential sample return targets and characterize potential sampling sites on asteroids. Below is a simulated example from Didymos flyby.
-https://youtu.be/GRE9HID77Dw (this could be embedded)
+We have made a preliminary study of [Multi-Asteroid Touring](https://www.researchgate.net/publication/323458920_Nanospacecraft_Fleet_for_Multi-asteroid_Touring_with_Electric_Solar_Wind_Sails) mission which would flyby hundreds of asteroids using tens of nanospacecraft equipped with electric solar wind sails. While flybys provide simple measurements of spectral imaging, the mission’s strength is in numbers – provide close-range images of an order of magnitude more asteroids of various spectral types and sizes and in various families. One of the objectives is to map potential sample return targets and characterize potential sampling sites on asteroids.
 
 **Your challenge is to study how data from multi-asteroid touring would help to plan future asteroid missions.**
 
-
 Data:
+
+- a simulated example from Didymos flyby: 
+https://youtu.be/GRE9HID77Dw
 
 - a simulated flyby data set here:
 https://www.dropbox.com/s/1obsvc8wpau1gc8/Didymos2OnlyForRec_CloserDepthNoRotUHSOptLinear_sunnyside500_pure.zip?dl=0
