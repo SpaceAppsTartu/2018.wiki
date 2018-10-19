@@ -34,13 +34,25 @@ Here we will list all ideas that will be presented on Friday at the Idea Pitchin
 
 10. [[Polar Quest (NASA Challenge)|Polar Quest (NASA Challenge)]]
 
-11. [[Invent Your Own Challenge|Invent Your Own Challenge]]
+11. Stargazing: Find the best places near you for stargazing
 
-12. more ideas ...
+12. Design by Nature pitch by Fleacho team
 
 ## Teams
 
 1. [Fleacho](https://2018.spaceappschallenge.org/challenges/can-you-build/design-based-nature-fusion/teams/fleacho/project)
 
-2. ...
+From pitched idea 12
+
+2. [Stargazing](https://2018.spaceappschallenge.org/challenges/what-world-needs-now/globe-observer/teams/stargazing/project)
+
+From pitched idea 11
+
+3. [Starships](https://2018.spaceappschallenge.org/challenges/what-world-needs-now/land-where-displaced-people-settle/teams/starships/project)
+
+From pitched idea 3: Map inhabited areas and estimate population
+
+4. team for pitched idea 2
+
+...
 
