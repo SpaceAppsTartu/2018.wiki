@@ -2,6 +2,8 @@
 
 _This idea is sponsored by Datel._
 
+Related challenges: [Looking GLOBE-ally](https://2018.spaceappschallenge.org/challenges/what-world-needs-now/globe-observer/details)
+
 ## Overview
 
 **Problem:**
