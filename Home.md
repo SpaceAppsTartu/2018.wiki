@@ -1,6 +1,6 @@
 # Welcome to the NASA Space Apps Challenge 2018 Tartu wiki!
 
-## Toolkit, selected goodies, advises, sites and softwarez for you to get started even faster
+## Toolkit, selected goodies, advises, sites and softwares for you to get started even faster
 
 [Toolkit.pdf](https://github.com/SpaceAppsTartu/2018/blob/master/Toolkit.pdf)
 
