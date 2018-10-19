@@ -34,7 +34,7 @@ Object location is marked in yellow (see the pic), DEM is as background and dark
 
 Test object: 
 
-- https://goo.gl/maps/5kxphhFGVUS2
+- https://goo.gl/maps/By4Ei1WaADo
 - Pfeiffer Canyon Bridge, CA-1, Big Sur, CA 93920, United States
 
 Data:
@@ -49,7 +49,7 @@ azimuth angles:
 
 STRM DEM:
 
-- http://www.cgiar-csi.org/data/srtm-90m-digital-elevation-database-v4-1
+- https://cgiarcsi.community/data/srtm-90m-digital-elevation-database-v4-1/
 
 Example of algorithm:
 
@@ -57,7 +57,7 @@ Example of algorithm:
 
 Object location query for the image and orbit depending on the swath:
 
-- https://scihub.copernicus.eu/userguide/5APIsAndBatchScripting
+- https://scihub.copernicus.eu/twiki/do/view/SciHubUserGuide/BatchScripting?redirectedfrom=SciHubUserGuide.8BatchScripting
 
 Additional bonus features (if you can do it):
 
