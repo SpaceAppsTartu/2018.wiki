@@ -1,10 +1,6 @@
 # How to map inhabited areas and estimate population within?
 
-Related challenges: [Looking GLOBE-ally](https://2018.spaceappschallenge.org/challenges/what-world-needs-now/globe-observer/details)
-
-.. or ..
-
-[The Land Where Displaced People Settle](https://2018.spaceappschallenge.org/challenges/what-world-needs-now/land-where-displaced-people-settle/details)
+Related challenges: [The Land Where Displaced People Settle](https://2018.spaceappschallenge.org/challenges/what-world-needs-now/land-where-displaced-people-settle/details)
 
 _This idea is sponsored by Positium._
 
