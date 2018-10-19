@@ -40,6 +40,7 @@ Here we will list all ideas that will be presented on Friday at the Idea Pitchin
 
 ## Teams
 
-1. be the first team, and get your GitHub repository linked here
+1. [Fleacho](https://2018.spaceappschallenge.org/challenges/can-you-build/design-based-nature-fusion/teams/fleacho/project)
+
 2. ...
 
