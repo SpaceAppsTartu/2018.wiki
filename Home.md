@@ -40,23 +40,15 @@ Here we will list all ideas that will be presented on Friday at the Idea Pitchin
 
 ## Teams
 
-1. [Fleacho](https://2018.spaceappschallenge.org/challenges/can-you-build/design-based-nature-fusion/teams/fleacho/project)
+1. [Fleacho](https://2018.spaceappschallenge.org/challenges/can-you-build/design-based-nature-fusion/teams/fleacho/project) - From pitched idea 7
 
-  From pitched idea 7
+2. [Stargazing](https://2018.spaceappschallenge.org/challenges/what-world-needs-now/globe-observer/teams/stargazing/project) - From pitched idea 11
 
-2. [Stargazing](https://2018.spaceappschallenge.org/challenges/what-world-needs-now/globe-observer/teams/stargazing/project)
-
-  From pitched idea 11
-
-3. [Starships](https://2018.spaceappschallenge.org/challenges/what-world-needs-now/land-where-displaced-people-settle/teams/starships/project)
-
-  From pitched idea 3: Map inhabited areas and estimate population
+3. [Starships](https://2018.spaceappschallenge.org/challenges/what-world-needs-now/land-where-displaced-people-settle/teams/starships/project) - From pitched idea 3: Map inhabited areas and estimate population
 
 4. Team for pitched idea 2
 
-5. [Ground Support Crowd](https://2018.spaceappschallenge.org/challenges/what-world-needs-now/globe-observer/teams/ground-support-crowed/members)
-
-  From pitched idea 8
+5. [Ground Support Crowd](https://2018.spaceappschallenge.org/challenges/what-world-needs-now/globe-observer/teams/ground-support-crowed/members) - From pitched idea 8
 
 
 
