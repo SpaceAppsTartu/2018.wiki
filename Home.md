@@ -50,7 +50,8 @@ Here we will list all ideas that will be presented on Friday at the Idea Pitchin
 
 5. [Ground Support Crowd](https://2018.spaceappschallenge.org/challenges/what-world-needs-now/globe-observer/teams/ground-support-crowed/members) - From pitched idea 8
 
+6. Team for pitched idea 4
 
+7. 
 
-...
 
