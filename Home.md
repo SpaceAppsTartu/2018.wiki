@@ -40,18 +40,18 @@ Here we will list all ideas that will be presented on Friday at the Idea Pitchin
 
 ## Teams
 
-1. [Fleacho](https://2018.spaceappschallenge.org/challenges/can-you-build/design-based-nature-fusion/teams/fleacho/project) - From pitched idea 7
+1. [Fleacho](https://2018.spaceappschallenge.org/challenges/can-you-build/design-based-nature-fusion/teams/fleacho/project) - From attending audience pitched idea 7
 
-2. [Stargazing](https://2018.spaceappschallenge.org/challenges/what-world-needs-now/globe-observer/teams/stargazing/project) - From pitched idea 11
+2. [Stargazing](https://2018.spaceappschallenge.org/challenges/what-world-needs-now/globe-observer/teams/stargazing/project) - From attending audience pitched idea 11
 
-3. [Starships](https://2018.spaceappschallenge.org/challenges/what-world-needs-now/land-where-displaced-people-settle/teams/starships/project) - From pitched idea 3: Map inhabited areas and estimate population
+3. [Starships](https://2018.spaceappschallenge.org/challenges/what-world-needs-now/land-where-displaced-people-settle/teams/starships/project) - For provided [idea 3](https://github.com/SpaceAppsTartu/2018/wiki/Map-inhabited-areas-and-estimate-population): Map inhabited areas and estimate population
 
-4. Team for pitched idea 2
+4. Team Viewsheds, for provided [idea 2](https://github.com/SpaceAppsTartu/2018/wiki/Viewsheds-from-Space-for-Sentinel1)
 
-5. [Ground Support Crowd](https://2018.spaceappschallenge.org/challenges/what-world-needs-now/globe-observer/teams/ground-support-crowed/members) - From pitched idea 8
+5. [Ground Support Crowd](https://2018.spaceappschallenge.org/challenges/what-world-needs-now/globe-observer/teams/ground-support-crowed/members) - From attending audience idea 8
 
-6. Team for pitched idea 4
+6. [Satify](https://2018.spaceappschallenge.org/challenges/what-world-needs-now/globe-observer/teams/satify/project) - Team provided [idea 4](https://github.com/SpaceAppsTartu/2018/wiki/satellite-data-lookup-app): App look up best available dataset among many satellites
 
-7. 
+7. [ViralSAT](https://2018.spaceappschallenge.org/challenges/what-world-needs-now/globe-observer/teams/viralsat/project) - formed during team building and developed own idea as team
 
 
