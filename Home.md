@@ -24,25 +24,25 @@ Here we will list all ideas that will be presented on Friday at the Idea Pitchin
 
 5. [[On the Shoulders of Giants (NASA Challenge)|On the Shoulders of Giants (NASA Challenge)]]
 
-6. [[Artify the Earth (NASA Challenge)|Artify the Earth (NASA Challenge)]]
+6. Stargazing: Find the best places near you for stargazing
 
-7. [[Polar Opposites (NASA Challenge)|Polar Opposites (NASA Challenge)]]
+7. Design by Nature pitch by Fleacho team
 
-8. [[Spot That Fire! (NASA Challenge)|Spot That Fire! (NASA Challenge)]]
+8. Ground support with software defined radio idea
 
-9. [[Space Apps: The Documentary (NASA Challenge)|Space Apps: The Documentary (NASA Challenge)]]
+9. [[Artify the Earth (NASA Challenge)|Artify the Earth (NASA Challenge)]]
 
-10. [[Polar Quest (NASA Challenge)|Polar Quest (NASA Challenge)]]
+10. [[Polar Opposites (NASA Challenge)|Polar Opposites (NASA Challenge)]]
 
-11. Stargazing: Find the best places near you for stargazing
+11. [[Spot That Fire! (NASA Challenge)|Spot That Fire! (NASA Challenge)]]
 
-12. Design by Nature pitch by Fleacho team
+12. [[Space Apps: The Documentary (NASA Challenge)|Space Apps: The Documentary (NASA Challenge)]]
 
 ## Teams
 
 1. [Fleacho](https://2018.spaceappschallenge.org/challenges/can-you-build/design-based-nature-fusion/teams/fleacho/project)
 
-From pitched idea 12
+From pitched idea 7
 
 2. [Stargazing](https://2018.spaceappschallenge.org/challenges/what-world-needs-now/globe-observer/teams/stargazing/project)
 
@@ -52,7 +52,13 @@ From pitched idea 11
 
 From pitched idea 3: Map inhabited areas and estimate population
 
-4. team for pitched idea 2
+4. Team for pitched idea 2
+
+5. [Ground Support Crowd](https://2018.spaceappschallenge.org/challenges/what-world-needs-now/globe-observer/teams/ground-support-crowed/members)
+
+From pitched idea 8
+
+
 
 ...
 
