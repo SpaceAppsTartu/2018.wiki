@@ -46,7 +46,7 @@ Here we will list all ideas that will be presented on Friday at the Idea Pitchin
 
 3. [Starships](https://2018.spaceappschallenge.org/challenges/what-world-needs-now/land-where-displaced-people-settle/teams/starships/project) - For provided [idea 3](https://github.com/SpaceAppsTartu/2018/wiki/Map-inhabited-areas-and-estimate-population): Map inhabited areas and estimate population
 
-4. Team Viewsheds, for provided [idea 2](https://github.com/SpaceAppsTartu/2018/wiki/Viewsheds-from-Space-for-Sentinel1)
+4. [Milky Way](https://2018.spaceappschallenge.org/challenges/what-world-needs-now/globe-observer/teams/milky-way-2/project), for provided [idea 2](https://github.com/SpaceAppsTartu/2018/wiki/Viewsheds-from-Space-for-Sentinel1)
 
 5. [Ground Support Crowd](https://2018.spaceappschallenge.org/challenges/what-world-needs-now/globe-observer/teams/ground-support-crowed/members) - From attending audience idea 8
 
